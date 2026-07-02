@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    
+    <!-- Google tag (gtag.js) - كود التتبع الجديد -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11248543839"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-11248543839');
+    </script>
+
+    <!-- Event snippet for نقرة صادرة إلى الخارج conversion page -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-11248543839/IJcuCJuGi7ocEN_Q3PMp',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+
+    <!-- دالة معالجة مكالمات الهاتف بشكل آمن مع تتبع التحويل -->
+    <script>
+    function makePhoneCall(phoneNumber) {
+      var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+      if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+        if (cleanNumber.startsWith('965')) {
+          cleanNumber = '+' + cleanNumber;
+        } else {
+          cleanNumber = '+965' + cleanNumber;
+        }
+      }
+      var telUrl = 'tel:' + cleanNumber;
+      
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(telUrl);
+      }
+      
+      setTimeout(function() {
+        window.location.href = telUrl;
+      }, 100);
+      
+      return false;
+    }
+
+    function trackWhatsAppClick(url) {
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(url);
+      }
+      setTimeout(function() {
+        window.open(url, '_blank');
+      }, 100);
+      return false;
+    }
+    </script>
+
+    <!-- بيانات منظمة لتحسين SEO لخدمات البناء والتشطيبات -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ConstructionCompany",
+        "name": "خدمات بناء وتشطيبات الكويت",
+        "description": "أفضل خدمات تركيب سيراميك، تكسير، مباني، بناء ملاحق، بناء غرف في الكويت. اتصل الآن 50794034.",
+        "telephone": "+96550794034",
+        "areaServed": "Kuwait",
+        "serviceType": "تركيب سيراميك, تكسير, مباني, بناء ملاحق, بناء غرف",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "Kuwait"
+        },
+        "openingHours": "Mo-Su 07:00-20:00"
+    }
+    </script>
+
+    <title>تركيب سيراميك - تكسير - مباني - بناء ملاحق وغرف | الكويت 50794034</title>
+    <meta name="description" content="أفضل خدمات تركيب سيراميك، تكسير، مباني، بناء ملاحق، بناء غرف في الكويت ✓ جودة عالية ✓ أسعار تنافسية ✓ اتصل الآن 50794034">
+    <meta name="keywords" content="تركيب سيراميك الكويت, تكسير مباني, بناء ملاحق, بناء غرف, مقاولات الكويت, تشطيبات">
+    <meta name="location" content="Kuwait">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-dark: #1E2A38;
+            --secondary-dark: #2C3E50;
+            --accent-orange: #E67E22;
+            --accent-gold: #F1C40F;
+            --light-bg: #F8F9FA;
+            --white: #FFFFFF;
+            --text-dark: #1E2F3D;
+            --call-green: #27AE60;
+            --whatsapp-green: #25D366;
+            --shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        body {
+            background: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+        
+        .scrolling-banner {
+            background: var(--primary-dark);
+            color: var(--accent-gold);
+            padding: 12px 0;
+            overflow: hidden;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border-bottom: 3px solid var(--accent-orange);
+        }
+        
+        .scrolling-content {
+            display: inline-block;
+            white-space: nowrap;
+            animation: scroll 24s linear infinite;
+            padding-left: 100%;
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+        
+        .navbar {
+            background: var(--primary-dark);
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: #fff;
+        }
+        .logo span {
+            color: var(--accent-gold);
+        }
+        .logo i {
+            color: var(--accent-orange);
+            margin-left: 8px;
+        }
+        
+        .phone-display {
+            color: white;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: rgba(255,255,255,0.12);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+        
+        .phone-display:hover {
+            transform: scale(1.05);
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #1E2A38, #2C3E50);
+            color: white;
+            padding: 5rem 2rem 7rem;
+            text-align: center;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-image: url('https://images.unsplash.com/photo-1581093588401-fbb62a02f120?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(26, 38, 50, 0.88);
+        }
+        
+        .hero * {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 2.4rem;
+            margin-bottom: 1rem;
+            font-weight: 900;
+        }
+        .hero h1 i {
+            color: var(--accent-orange);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 750px;
+            margin: 0 auto 2rem;
+            color: #d5dce4;
+            font-weight: 500;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.2rem;
+            margin-top: 1.5rem;
+        }
+        
+        .hero-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.9rem 2.2rem;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 18px rgba(39, 174, 96, 0.4);
+            border: none;
+            cursor: pointer;
+            will-change: transform;
+        }
+        
+        .hero-btn:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .call-btn {
+            background: var(--call-green);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn {
+            background: var(--whatsapp-green);
+            box-shadow: 0 4px 18px rgba(37, 211, 102, 0.4);
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-dark);
+            font-size: 2rem;
+            position: relative;
+        }
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--accent-orange);
+            margin: 0.5rem auto 0;
+            border-radius: 4px;
+        }
+        
+        .services {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: var(--white);
+            padding: 2rem 1.8rem;
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-bottom: 5px solid var(--accent-orange);
+            will-change: transform;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+        }
+        
+        .service-icon {
+            font-size: 2.8rem;
+            color: var(--accent-orange);
+            margin-bottom: 1rem;
+        }
+        
+        .service-list {
+            padding-right: 20px;
+            line-height: 2;
+            font-size: 1rem;
+            list-style: none;
+        }
+        .service-list li {
+            position: relative;
+            padding-right: 28px;
+            margin-bottom: 0.5rem;
+        }
+        .service-list li::before {
+            content: "✓";
+            color: var(--call-green);
+            font-weight: 700;
+            position: absolute;
+            right: 0;
+        }
+        
+        .features-section {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: 2rem 1rem;
+            border-radius: 16px;
+            background: var(--light-bg);
+            transition: transform 0.3s;
+            border: 1px solid #eee;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .feature-card i {
+            font-size: 2.5rem;
+            color: var(--accent-orange);
+            margin-bottom: 1rem;
+        }
+        
+        .process {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 1.8rem;
+            background: var(--white);
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        .step .num {
+            background: var(--accent-orange);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin: 0 auto 1rem;
+        }
+        
+        .floating-btns {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+            gap: 1rem;
+        }
+        
+        .floating-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 1.8rem;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .floating-btn:hover {
+            transform: scale(1.06);
+        }
+        .floating-call { background: var(--call-green); }
+        .floating-whatsapp { background: var(--whatsapp-green); }
+        
+        .contact-form {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border 0.2s;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: var(--accent-orange);
+            outline: none;
+        }
+        .form-group textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .submit-btn {
+            background: var(--accent-orange);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            font-size: 1.1rem;
+        }
+        .submit-btn:hover {
+            background: #d35400;
+            transform: scale(1.02);
+        }
+        
+        .contact-info {
+            background: var(--primary-dark);
+            color: white;
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            margin-top: 2rem;
+            border-right: 6px solid var(--accent-orange);
+        }
+        .contact-info i {
+            color: var(--accent-gold);
+        }
+        
+        .search-tags {
+            background: var(--white);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            border-top: 1px solid #e9ecef;
+        }
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+        .service-tag {
+            background: var(--primary-dark);
+            padding: 0.6rem 1.5rem;
+            border-radius: 40px;
+            color: white;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 2px solid var(--accent-gold);
+            transition: transform 0.2s;
+            cursor: default;
+        }
+        .service-tag:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+        
+        .simple-footer {
+            background: var(--primary-dark);
+            color: #d5dce4;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            border-top: 3px solid var(--accent-orange);
+        }
+        .simple-footer .footer-phone {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+            cursor: pointer;
+            margin: 0.5rem 0;
+            transition: transform 0.2s;
+        }
+        .simple-footer .footer-phone:hover {
+            transform: scale(1.05);
+            color: var(--accent-orange);
+        }
+        
+        @media (max-width: 768px) {
+            .hero { padding: 4rem 1rem 5rem; min-height: 50vh; }
+            .hero h1 { font-size: 1.7rem; }
+            .hero p { font-size: 1rem; }
+            .services, .features-section, .process, .contact-form { padding: 3rem 1rem; }
+            .floating-btns { bottom: 1rem; right: 1rem; }
+            .floating-btn { padding: 0.8rem 1.2rem; font-size: 0.9rem; }
+            .navbar { flex-direction: column; gap: 0.5rem; }
+            .logo { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="scrolling-banner">
+        <div class="scrolling-content">
+            🏗️ تركيب سيراميك - تكسير - مباني - بناء ملاحق - بناء غرف | 📞 50794034 | جودة عالية - أسعار تنافسية - خدمة سريعة في الكويت
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-hard-hat"></i> <span>خدمات</span> البناء والتشطيبات</div>
+        <div class="phone-display" onclick="makePhoneCall('50794034')">
+            <i class="fas fa-phone"></i> 50794034
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div style="display: inline-block; background: var(--accent-orange); padding: 0.4rem 1.8rem; border-radius: 40px; font-weight: 700; margin-bottom: 1.5rem; font-size: 0.95rem;">
+            <i class="fas fa-tools"></i> مقاولات عامة - تشطيبات
+        </div>
+        <h1>تركيب سيراميك · تكسير · بناء ملاحق وغرف</h1>
+        <p>نقدم كافة خدمات البناء والتشطيبات في الكويت: تركيب سيراميك بأعلى دقة، تكسير المباني، بناء ملاحق، بناء غرف جديدة، تشطيبات داخلية وخارجية. فريق محترف، مواد عالية الجودة، تنفيذ سريع.</p>
+        <div class="hero-buttons">
+            <button class="hero-btn call-btn" onclick="makePhoneCall('50794034')">
+                <i class="fas fa-phone-volume"></i> اتصل الآن
+            </button>
+            <button class="hero-btn whatsapp-btn" onclick="trackWhatsAppClick('https://wa.me/96550794034')">
+                <i class="fab fa-whatsapp"></i> واتساب فوري
+            </button>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2 class="section-title">خدماتنا المتخصصة</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-th-large service-icon"></i>
+                <h3>تركيب سيراميك ورخام</h3>
+                <ul class="service-list">
+                    <li>تركيب سيراميك أرضيات وجدران</li>
+                    <li>تركيب رخام وغرانيت للمطابخ والحمامات</li>
+                    <li>تنفيذ ديكورات سيراميك مميزة</li>
+                    <li>تبليط المسابح والحدائق</li>
+                    <li>معالجة السيراميك القديم وترميمه</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-hammer service-icon"></i>
+                <h3>تكسير وترميم المباني</h3>
+                <ul class="service-list">
+                    <li>تكسير جدران وأسقف داخلية</li>
+                    <li>تكسير خرسانة مسلحة وأساسات</li>
+                    <li>ترميم المباني القديمة</li>
+                    <li>إزالة الهياكل غير المرغوب فيها</li>
+                    <li>نقل الأنقاض والتخلص منها بأمان</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-building service-icon"></i>
+                <h3>بناء ملاحق وغرف جديدة</h3>
+                <ul class="service-list">
+                    <li>بناء ملاحق خارجية للمنازل</li>
+                    <li>بناء غرف إضافية داخلية</li>
+                    <li>تشطيب كامل للملاحق</li>
+                    <li>توسعة المباني وإضافة طوابق</li>
+                    <li>تصميم وتنفيذ حسب الطلب</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <h2 class="section-title">لماذا نختار خدماتنا؟</h2>
+        <div class="features-grid">
+            <div class="feature-card"><i class="fas fa-medal"></i><h3>جودة عالية</h3><p>مواد متميزة وتنفيذ احترافي</p></div>
+            <div class="feature-card"><i class="fas fa-clock"></i><h3>التزام بالوقت</h3><p>تسليم المشاريع في المواعيد المحددة</p></div>
+            <div class="feature-card"><i class="fas fa-hand-holding-usd"></i><h3>أسعار تنافسية</h3><p>أفضل قيمة مقابل المال</p></div>
+            <div class="feature-card"><i class="fas fa-users-cog"></i><h3>فريق محترف</h3><p>عمالة مدربة وخبراء في البناء</p></div>
+        </div>
+    </section>
+
+    <section class="process">
+        <h2 class="section-title">خطوات العمل</h2>
+        <div class="steps">
+            <div class="step"><div class="num">1</div><h3>استشارة ومعاينة</h3><p>نزور الموقع ونفهم احتياجاتك بدقة</p></div>
+            <div class="step"><div class="num">2</div><h3>عرض السعر والاتفاق</h3><p>نقدم عرضاً واضحاً وبنوداً محددة</p></div>
+            <div class="step"><div class="num">3</div><h3>تنفيذ العمل</h3><p>فريق متخصص ينجز العمل بأعلى جودة</p></div>
+            <div class="step"><div class="num">4</div><h3>تسليم وضمان</h3><p>تسليم المشروع وضمان على الأعمال</p></div>
+        </div>
+    </section>
+
+    <section class="contact-form" id="contact">
+        <h2 class="section-title">اطلب خدمتك الآن</h2>
+        <div class="form-container">
+            <form id="contactForm">
+                <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" name="name" required></div>
+                <div class="form-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone" name="phone" required></div>
+                <div class="form-group"><label for="area">المنطقة في الكويت</label><input type="text" id="area" name="area" required></div>
+                <div class="form-group"><label for="service">نوع الخدمة المطلوبة</label>
+                    <select id="service" name="service" required>
+                        <option value="">اختر الخدمة</option>
+                        <option value="تركيب سيراميك">تركيب سيراميك</option>
+                        <option value="تكسير مباني">تكسير مباني</option>
+                        <option value="بناء ملاحق">بناء ملاحق</option>
+                        <option value="بناء غرف">بناء غرف</option>
+                        <option value="تشطيبات داخلية">تشطيبات داخلية</option>
+                        <option value="ترميم">ترميم</option>
+                    </select>
+                </div>
+                <div class="form-group"><label for="message">تفاصيل المشروع (المساحة، المواد، الملاحظات)</label><textarea id="message" name="message" placeholder="اذكر تفاصيل المشروع، المساحة، نوع المواد، أي متطلبات خاصة..."></textarea></div>
+                <button type="submit" class="submit-btn">إرسال الطلب</button>
+            </form>
+        </div>
+        <div class="contact-info">
+            <i class="fas fa-clock"></i> <strong>ساعات العمل:</strong> من 7 صباحاً حتى 8 مساءً (جميع أيام الأسبوع)
+            <br><br>
+            <i class="fas fa-map-pin"></i> <strong>نخدم جميع مناطق الكويت</strong> | تركيب سيراميك - تكسير - بناء
+        </div>
+    </section>
+
+    <div class="search-tags">
+        <h3>خدمات البناء والتشطيبات في الكويت</h3>
+        <div class="tags-container">
+            <span class="service-tag">تركيب سيراميك</span>
+            <span class="service-tag">تكسير مباني</span>
+            <span class="service-tag">بناء ملاحق</span>
+            <span class="service-tag">بناء غرف</span>
+            <span class="service-tag">مقاولات الكويت</span>
+            <span class="service-tag">تشطيبات داخلية</span>
+            <span class="service-tag">ترميم منازل</span>
+            <span class="service-tag">أفضل مقاول بالكويت</span>
+            <span class="service-tag">رقم مقاول بناء</span>
+        </div>
+    </div>
+
+    <div class="floating-btns">
+        <button class="floating-btn floating-call" onclick="makePhoneCall('50794034')">
+            <i class="fas fa-phone-volume"></i> اتصال
+        </button>
+        <button class="floating-btn floating-whatsapp" onclick="trackWhatsAppClick('https://wa.me/96550794034')">
+            <i class="fab fa-whatsapp"></i> واتساب
+        </button>
+    </div>
+
+    <footer class="simple-footer">
+        <p>خدمات تركيب سيراميك، تكسير، بناء ملاحق، بناء غرف في الكويت | جودة واحترافية</p>
+        <div class="footer-phone" onclick="makePhoneCall('50794034')"><i class="fas fa-phone"></i> 50794034</div>
+        <p>فريق متخصص - تنفيذ سريع - ضمان على الأعمال</p>
+        <p style="margin-top: 0.8rem; font-size: 0.85rem;">جميع الحقوق محفوظة © 2026</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion();
+            }
+            alert('شكراً لتواصلكم! سنقوم بالاتصال بكم لتأكيد الطلب وتحديد موعد المعاينة في أقرب وقت.');
+            this.reset();
+        });
+        
+        function makePhoneCall(phoneNumber) {
+            var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+            if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+                if (cleanNumber.startsWith('965')) {
+                    cleanNumber = '+' + cleanNumber;
+                } else {
+                    cleanNumber = '+965' + cleanNumber;
+                }
+            }
+            var telUrl = 'tel:' + cleanNumber;
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion(telUrl);
+            }
+            setTimeout(function() {
+                window.location.href = telUrl;
+            }, 100);
+            return false;
+        }
+        
+        function trackWhatsAppClick(url) {
+            if (typeof gtag_report_conversion === 'function') {
+                gtag_report_conversion(url);
+            }
+            setTimeout(function() {
+                window.open(url, '_blank');
+            }, 100);
+            return false;
+        }
+    </script>
+</body>
+</html>
